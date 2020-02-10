@@ -8,6 +8,7 @@
 
 ## Collector:
 * Right Bumper - Intake in
+* Left Bumper - Intake Out
 
 ## Climber:
 * D-Pad: Climber Up, Climber Down
