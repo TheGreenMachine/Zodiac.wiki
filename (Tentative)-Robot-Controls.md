@@ -3,7 +3,7 @@
 ## Drivetrain:
 * Left Joystick (+Y, -Y): Throttle 
 * Right Joystick (+X, -X): Rotation
-* Button A (While Held): Break Mode
+* Button A (While Held): Break Mode -- Needed?
 * Button X, B (While Held??): Load Station Spline
 
 ## Collector:
