@@ -7,8 +7,8 @@
 * Button X, B (While Held??): Load Station Spline
 
 ## Collector:
-* Right Bumper - Intake in
-* Left Bumper - Intake Out
+* Right Bumper - Collector in, intake off
+* Left Bumper - Collector out, intake on
 
 ## Climber:
 * D-Pad: Climber Up, Climber Down
