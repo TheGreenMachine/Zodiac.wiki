@@ -2,29 +2,34 @@
 
 ## Drivetrain:
 * Left Joystick (+Y, -Y): Throttle 
-* Right Joystick (+X, -X): Rotation
-* Button A (While Held): Break Mode -- Needed?
-* Button X, B (While Held??): Load Station Spline
+* Right Joystick (+X, -X): Rotation (Press in for quick turn)
+* Button A (While Held): Brake Mode
+* Button X (While Held?) Feeder To Trench Spline
+* Button B (While Held?) Trench To Feeder Spline
 
 ## Collector:
-* Right Bumper - Collector in, intake off
-* Left Bumper - Collector out, intake on
+* Right Bumper - Collector in, intake off, spindexer off
+* Left Bumper - Collector out, intake on, spindexer on
 
 ## Climber:
-* D-Pad: Climber Up, Climber Down
+* D-Pad (Up, Down): Climber Up, Climber Down
 
 # Operator Gamepad
 
 ## Shooter
-* ??: Run Spindexer, Elevate Ball, Shoot: ??
-* ??: Lock-on Target
+* Right Trigger: Run Spindexer, Elevate Ball, Shoot
 
 ## Turret:
-* ??: Manual Control
+* D-Pad (Left, Right): Jog Left/Right
+* ??: Lock-on Target
 
 ## Climber:
-* Left Joystick (+Y, -Y): Move Climber up and down
+* Left Joystick (+Y, -Y): Move Climber up and down (variable speed)
 
+## Spinner
+* Start: Reset initial color
+* X: Spin to target color
+* B: Spin three times
 
 
 
