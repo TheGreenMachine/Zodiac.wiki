@@ -25,11 +25,16 @@
 
 ## Climber:
 * Left Joystick (+Y, -Y): Move Climber up and down (variable speed)
+* Left Trigger (TBD): Deploy Climber
 
 ## Spinner
 * Start: Reset initial color
 * X: Spin to target color
 * B: Spin three times
+
+## Hopper
+* Y: Feeder Flap Out
+* A: Feeder Flap In
 
 
 
