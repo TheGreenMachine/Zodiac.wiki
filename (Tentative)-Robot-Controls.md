@@ -25,7 +25,7 @@
 
 ## Climber:
 * Left Joystick (+Y, -Y): Move Climber up and down (variable speed)
-* Left Trigger (TBD): Deploy Climber
+* Left Trigger: Deploy Climber
 
 ## Spinner
 * Start: Reset initial color
