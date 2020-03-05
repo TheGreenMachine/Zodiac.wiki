@@ -2,14 +2,13 @@
 
 ## Drivetrain:
 * Left Joystick (+Y, -Y): Throttle 
-* Right Joystick (+X, -X): Rotation (Press in for quick turn)
+* Right Joystick (+X, -X): Rotation 
 * Button A (While Held): Brake Mode
-* Button X (While Held?) Feeder To Trench Spline
-* Button B (While Held?) Trench To Feeder Spline
+* Button X: Feeder To Trench Spline
+* Button B: Trench To Feeder Spline
 
 ## Collector:
-* Right Bumper - Collector in, intake off, spindexer off
-* Left Bumper - Collector out, intake on, spindexer on
+* Left Bumper (toggle) - Collector, spindexer, intake
 
 ## Climber:
 * D-Pad (Up, Down): Climber Up, Climber Down
@@ -21,20 +20,20 @@
 
 ## Turret:
 * D-Pad (Left, Right): Jog Left/Right
-* ??: Lock-on Target
+* Left Bumper (while-held): Auto-aim vision
+* D-Pad down: return to field based turret control
 
 ## Climber:
-* Left Joystick (+Y, -Y): Move Climber up and down (variable speed)
-* Left Trigger: Deploy Climber
+* Left Joystick (-Y): Move Climber down (variable speed)
+* D-Pad up: Deploy Climber
 
-## Spinner
+~~~## Spinner
 * Start: Reset initial color
 * X: Spin to target color
-* B: Spin three times
+* B: Spin three times~~~
 
 ## Hopper
-* Y: Feeder Flap Out
-* A: Feeder Flap In
+* Y (while held): Feeder Flap
 
 
 
