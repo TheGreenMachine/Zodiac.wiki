@@ -27,10 +27,10 @@
 * Left Joystick (-Y): Move Climber down (variable speed)
 * D-Pad up: Deploy Climber
 
-~~~## Spinner
+~~## Spinner
 * Start: Reset initial color
 * X: Spin to target color
-* B: Spin three times~~~
+* B: Spin three times~~
 
 ## Hopper
 * Y (while held): Feeder Flap
